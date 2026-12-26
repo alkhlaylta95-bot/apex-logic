@@ -1,0 +1,6 @@
+{
+  "name": "APEX LOGIC — Smart Registration Advisor",
+  "description": "APEX LOGIC Smart Registration Advisor: Smarter Decisions. Better Schedules. An intelligent bilingual university registration assistant for study plan extraction, eligibility checking, and conflict-free schedule building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
